@@ -1,16 +1,19 @@
-## Hi there 👋
+# Портфолио аналитика данных
 
-<!--
-**skyceberg/skyceberg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Здесь собраны мои рабочие и учебные проекты по анализу данных и созданию дашбордов.
 
-Here are some ideas to get you started:
+## Рабочие кейсы
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Аналитика технического обслуживания лифтов](https://github.com/skyceberg/elevator-maintenance-analytics)
+Проект по анализу данных о техническом обслуживании лифтов.
+
+### [Аналитика лифтового хозяйства в DataLens](https://github.com/skyceberg/elevator-analytics-datalens)
+Визуализация данных и создание аналитических дашбордов в Yandex DataLens.
+
+## Учебные проекты
+
+### [Дашборды строительных проектов](https://github.com/skyceberg/construction-project-dashboards)
+Учебный проект по созданию дашбордов для анализа строительных проектов.
+
+### [A/B-тест рекламных баннеров](https://github.com/skyceberg/ad-banners-ab-test)
+Учебный проект по анализу результатов A/B-тестирования рекламных баннеров.
